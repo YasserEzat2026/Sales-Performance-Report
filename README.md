@@ -1,6 +1,5 @@
 # Interactive Sales Performance Report (Power BI)
-🚀 **[Click Here to View the Live Interactive Dashboard](https://app.powerbi.com/view?r=eyJrIjoiZjRjNzFmNDYtYjg3NS00NGEwLWIxOTItY2EyMWQxODJ1OTVjIiwidCI6Ijk5YTA3NWJmLTAwZDctNDM0S0S04ZDE5LWRmMGYxYzQ3ZDk4MCIsImMiOjF9)**
-
+🚀 **[Click Here to View the Live Interactive Dashboard]( https://app.powerbi.com/view?r=eyJrIjoiZjRjNzFmNDYtYjg3NS00NGEwLWIxOTItY2EyMWQxODJlOTVjIiwidCI6Ijk5YTA3NWJmLTAwZDctNDM4OS04ZDE5LWRmMGYxYzQ3ZDk4MCIsImMiOjh9 )**
 ---
 ## 📌 Project Overview
 This repository contains an **Interactive Sales Performance Dashboard** built using **Power BI**. The dashboard is designed to analyze and track sales revenue, optimize product distribution, and evaluate seasonal sales trends to help businesses maximize turnover and improve operational efficiency.
